@@ -1,0 +1,47 @@
+# ==========================================
+# Python Virtual Environment
+# ==========================================
+.venv/
+venv/
+env/
+
+# ==========================================
+# Python Cache and Compiled Files
+# ==========================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Jupyter Notebook Checkpoints
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Raw and Processed Datasets
+# ==========================================
+data/raw/
+data/processed/
+
+# ==========================================
+# Trained Models and Generated Artifacts
+# ==========================================
+models/
+*.joblib
+*.pkl
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
