@@ -63,7 +63,7 @@ The planned workflow includes:
 - [x] Preliminary data-quality assessment
 - [x] Investigation of unknown categorical values
 - [x] Exploratory Data Analysis (EDA)
-- [ ] Feature selection and preprocessing
+- [x] Feature selection and preprocessing
 - [ ] KNN model development
 - [ ] Hyperparameter tuning and cross-validation
 - [ ] Final model evaluation
